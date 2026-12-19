@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Updated the oversized `tools/call` input error message to name array items and object properties and advise sending fewer of them.
+
 ### Added
 - Initial release: MCP server for Time Doctor's employee time-tracking API.
 - Company tools: `timedoctor_list_companies`, `timedoctor_get_company`.
